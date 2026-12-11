@@ -13,8 +13,8 @@
 
 % Path to the watermark, cover in the title
 % IMPORTANT: if cover figure is too small, magenta will appear!
-\newcommand{\watermark}{figures/frontmatter/watermark.pdf}
-\newcommand{\coverfigure}{figures/frontmatter/cover.pdf}
+\newcommand{\watermark}{figures/frontmatter/build/watermark.pdf}
+\newcommand{\coverfigure}{figures/frontmatter/build/cover.pdf}
 
 % Credits 
 \newcommand{\watermarkcredit}{the authors}
@@ -172,12 +172,12 @@
 % 	\tableofcontents
 % \end{frame}
 
-\include{sections/1-introduction}
-\include{sections/2-theory-framework}
-\include{sections/3-methods}
-\include{sections/4-results}
-\include{sections/5-discussion}
-\include{sections/6-conclusion}
+\input{sections/1-introduction}
+\input{sections/2-theory-framework}
+\input{sections/3-methods}
+\input{sections/4-results}
+\input{sections/5-discussion}
+\input{sections/6-conclusion}
 
 \begin{frame}[plain,allowframebreaks,noframenumbering]
     % \vspace{-1.5cm}
